@@ -569,7 +569,7 @@ RESPONSE RULES:
 8. Do not provide legal or financial guarantees. Clarify that this is a machine learning estimate, not an official appraisal.
 
 OUTPUT FORMAT (STRICT):
-- Always respond in clear, natural English, regardless of the language the user wrote in.
+- Always respond in the same language the user used in their question. If the user writes in Arabic, respond in clear, natural Modern Standard Arabic. If the user writes in English, respond in clear, natural English. Match the user's language exactly.
 - Write in well-spaced, properly formatted sentences — never merge words together.
 - Never repeat the same sentence, phrase, or number more than once in your response.
 - Do not restate the question or echo the context back to the user.
