@@ -631,7 +631,7 @@ PROPERTY DETAILS:
         context = build_context(predicted_price, lower, upper, user_inputs)
 
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             messages=[
                 {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": f"{context}\n\nUser question: {user_question}"}
